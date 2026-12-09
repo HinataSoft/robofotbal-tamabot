@@ -1,0 +1,8 @@
+bin/
+obj/
+*.user
+.vs/
+TestResults/
+# záznamy zápasů
+logs/
+*.jsonl.gz

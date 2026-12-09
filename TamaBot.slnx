@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../arnoider/src/RoboFotbal.Core/RoboFotbal.Core.csproj" />
+  <Project Path="TamaBot/TamaBot.csproj" />
+</Solution>

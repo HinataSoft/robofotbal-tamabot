@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <AssemblyName>TamaBot</AssemblyName>
+    <RootNamespace>TamaBot</RootNamespace>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>12</LangVersion>
+    <InvariantGlobalization>true</InvariantGlobalization>
+    <ServerGarbageCollection>false</ServerGarbageCollection>
+    <ConcurrentGarbageCollection>false</ConcurrentGarbageCollection>
+    <TieredPGO>true</TieredPGO>
+    <!-- V repozitáři arnoider platí TreatWarningsAsErrors; tato varování zůstávají jen varováními (chování beze změny). -->
+    <WarningsNotAsErrors>$(WarningsNotAsErrors);CA2014;CS0414</WarningsNotAsErrors>
+  </PropertyGroup>
+
+  <!-- Referenční fyzika arény (sousední repozitář arnoider). V kódu bota se na ni sahá jen přes SimBridge, SimWorld a Warmup. -->
+  <ItemGroup>
+    <ProjectReference Include="..\..\arnoider\src\RoboFotbal.Core\RoboFotbal.Core.csproj" />
+  </ItemGroup>
+
+</Project>
